@@ -36,6 +36,9 @@ Plain HTML, CSS, and JavaScript. [serve](https://github.com/vercel/serve) is use
 
 Counters are stored entirely in your browser's `localStorage`. Clearing your browser data or site storage will delete them. There is no server-side storage or sync.
 
+## Demo
+[Demo Website](https://simple-counter.andyfransisko.com)
+
 ## License
 
 [MIT](LICENSE)
