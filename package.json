@@ -1,0 +1,20 @@
+{
+  "name": "simple-counter",
+  "version": "1.0.0",
+  "description": "Tally — a simple multi-counter app with localStorage persistence.",
+  "homepage": "https://andyfransisko.github.io/simple-counter/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andyfransisko/simple-counter.git"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "echo \"static app: no build step\"",
+    "verify:build": "npm run build",
+    "start": "serve -s . -l tcp://0.0.0.0:3000"
+  },
+  "dependencies": {
+    "serve": "14.2.6"
+  }
+}
